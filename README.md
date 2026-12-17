@@ -17,10 +17,6 @@ Modelagens e exercícios de **SQL** feitos na disciplina de **Banco de Dados** d
 ## 🛠️ Tecnologias
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-## ▶️ Como usar
-Abra o **pgAdmin**, crie um banco vazio, abra o *Query Tool* e rode o script desejado.
-
-> Todos os dados (nomes, CPFs, e-mails) são fictícios, criados só para os exercícios.
 
 ## 👩‍💻 Autora
 Feito por **Letícia** — [GitHub](https://github.com/leticiapgilioti)
