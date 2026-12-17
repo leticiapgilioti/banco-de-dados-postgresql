@@ -16,7 +16,3 @@ Modelagens e exercícios de **SQL** feitos na disciplina de **Banco de Dados** d
 
 ## 🛠️ Tecnologias
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-
-## 👩‍💻 Autora
-Feito por **Letícia** — [GitHub](https://github.com/leticiapgilioti)
